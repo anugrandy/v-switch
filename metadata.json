@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "KWin/WindowSwitcher",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "anugrandy"
+            }
+        ],
+        "Description": "Inverted-triangle window switcher with live preview and per-app accent colors",
+        "Icon": "preferences-system-windows",
+        "Id": "org.anugrandy.vswitch",
+        "License": "GPL-3.0-or-later",
+        "Name": "V-Switch",
+        "Version": "0.1.0",
+        "Website": "https://github.com/anugrandy/v-switch"
+    },
+    "X-Plasma-API": "declarativeappletscript"
+}
